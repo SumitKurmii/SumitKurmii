@@ -1,46 +1,56 @@
+## Ship · learn · repeat
+
 <div align="center">
 
 # Sumit Kurmi
 
-**Software Engineering · Problem Solving · Open Source**
+> Frontend or full-stack engineer
 
-B.Tech, Electronics & Communication Engineering | NIT Jamshedpur
-
-[LinkedIn](https://www.linkedin.com/in/sumit-kurmi-785347328/) · [Codeforces](https://codeforces.com/profile/NaanStopCoder) · [LeetCode](https://leetcode.com/u/Sumit_kurmi/)
+<p align="center">
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=sumitkurmii"><img src="https://www.gitskins.com/api/section/hero?username=sumitkurmii&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F257912855%3Fv%3D4" alt="sumitkurmii hero visual" /></a>
+</p>
 
 </div>
 
-I enjoy building software where algorithms, backend systems and real-world problems meet. My current focus is on C++, full-stack engineering, database systems and open-source contributions.
+## The current loop
 
-### Selected projects
+> Building useful things and learning in public.
 
-| Project | Highlights |
-| :--- | :--- |
-| **[Krikbuzz Live](https://github.com/SumitKurmii/krikbuzz-live)** · [Live demo](https://krikbuzz-13-239-96-140.sslip.io/) | Real-time cricket simulation with WebSockets, ordered reconnect replay, Redis and grounded AI commentary. AWS EC2 deployment; 37 passing tests and verified load test with 50 concurrent clients. |
-| **[ShatranjOne](https://github.com/SumitKurmii/ShatranjOne)** | C++17 chess engine built from scratch. Legal move generation, negamax and alpha-beta search; 335 passing tests across CI configurations. |
-| **[UPSC Newspaper Analyzer](https://github.com/SumitKurmii/ai-upsc-newspaper-analyzer)** · [Live demo](https://sumit-upsc-analyzer.onrender.com/) | Full-stack application that turns newspaper PDFs into structured exam-relevant notes using Gemini and React/Express. |
-| **[Smart Mess Management](https://github.com/SumitKurmii/smart-mess-management-system)** | Student and administrator portals for meal booking, feedback and food-waste analytics using React, Express and MongoDB. |
+- 📍 Based in **Jamshedpur**
+- 🏢 Working at **National Institute of Technology Jamshedpur, Adityapur**
+- 👥 **0** followers · **0** following
 
-### Open source
+*Small, useful work over vague claims.*
 
-Submitted two bug-fix pull requests to [DevTrack](https://github.com/Priyanshu-byte-coder/devtrack) through Winter of Code Social:
+## Things I’m building
 
-- [#5504](https://github.com/Priyanshu-byte-coder/devtrack/pull/5504) · Fixed Wrapped intro clipping on short desktop screens.
-- [#5549](https://github.com/Priyanshu-byte-coder/devtrack/pull/5549) · Fixed long username clipping and added a regression test.
+<table>
+<tr><td width="32%"><b><a href="https://github.com/SumitKurmii/krikbuzz-live">krikbuzz-live</a></b></td><td>Real-time T10 cricket match centre with WebSockets, AI commentary, grounded match Q&amp;A, fan predictions and durable PostgreSQL. Built for India AI Open Round 2.<br/><sub>JavaScript · 1 stars</sub></td></tr>
+<tr><td width="32%"><b><a href="https://github.com/SumitKurmii/ShatranjOne">ShatranjOne</a></b></td><td>A chess engine built from scratch in C++17, with the long-term goal of developing a full-stack chess platform.<br/><sub>C++ · 1 stars</sub></td></tr>
+<tr><td width="32%"><b><a href="https://github.com/SumitKurmii/ai-upsc-newspaper-analyzer">ai-upsc-newspaper-analyzer</a></b></td><td>AI-powered web application that analyzes newspaper PDFs and extracts structured UPSC-relevant insights using React, Node.js, Express, and Gemini API.<br/><sub>JavaScript · 1 stars</sub></td></tr>
+<tr><td width="32%"><b><a href="https://github.com/SumitKurmii/smart-mess-management-system">smart-mess-management-system</a></b></td><td>Smart Mess Management &amp; Food Waste Reduction System<br/><sub>JavaScript · 1 stars</sub></td></tr>
+</table>
 
-### Technologies
+## Signals
 
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-222222?style=flat-square&logo=javascript)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS%20EC2-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=sumitkurmii&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F257912855%3Fv%3D4" alt="sumitkurmii stats visual" />
+</p>
 
-<div align="center">
-<sub>Open to software engineering internships and meaningful open-source collaboration.</sub>
-</div>
+<p><code>141 contributions</code> · <code>4 day streak</code></p>
+
+## The shipping calendar
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=sumitkurmii&theme=satan" alt="sumitkurmii contribution activity" />
+</p>
+
+## Work with me
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=sumitkurmii&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F257912855%3Fv%3D4" alt="sumitkurmii social visual" />
+</p>
+
+<a href="https://github.com/sumitkurmii">GitHub</a>
+
+<p align="center"><sub>Sumit Kurmi · Indie hacker profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=sumitkurmii">GitSkins</a></sub></p>
